@@ -8,7 +8,7 @@ Bot 的生死与 Socket 无关：Socket 生灭只改桥的状态。
 
 > 给其他 agent 的上手清单（现场、工具参数、标准五步、失败与坑）：[SKILL.md](./SKILL.md)。
 
-线路协议是 [`koishi-plugin-adapter-dsh`](https://github.com/th-dd/koishi-plugin-adapter-dsh) 的 `PROTOCOL.md`（v1），本包是它的客户端实现。
+线路协议是 [`koishi-plugin-adapter-dsh`](https://github.com/thTag/koishi-plugin-adapter-dsh) 的 `PROTOCOL.md`（v1），本包是它的客户端实现。
 
 ## 当前范围（T3 / T4）
 

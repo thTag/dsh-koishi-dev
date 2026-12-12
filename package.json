@@ -1,6 +1,6 @@
 {
   "name": "dsh-koishi-dev",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Koishi ↔ DSH 联调桥：从 DSH 侧反向连入常驻 Koishi，提供连接、ping、状态、日志、消息、回包断言、热重载、插件安装、目录 watch 编译热载与断线工具。",
   "type": "module",
   "main": "index.js",
@@ -48,11 +48,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/th-dd/dsh-koishi-dev.git"
+    "url": "git+https://github.com/thTag/dsh-koishi-dev.git"
   },
   "author": "thdd",
-  "homepage": "https://github.com/th-dd/dsh-koishi-dev#readme",
+  "homepage": "https://github.com/thTag/dsh-koishi-dev#readme",
   "bugs": {
-    "url": "https://github.com/th-dd/dsh-koishi-dev/issues"
+    "url": "https://github.com/thTag/dsh-koishi-dev/issues"
   }
 }
