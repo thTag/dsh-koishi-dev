@@ -1,0 +1,58 @@
+{
+  "name": "dsh-koishi-dev",
+  "version": "0.1.0",
+  "description": "Koishi ↔ DSH 联调桥：从 DSH 侧反向连入常驻 Koishi，提供连接、ping、状态、日志、消息、回包断言、热重载、插件安装、目录 watch 编译热载与断线工具。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "SKILL.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "compatibility": {
+      "dsh": ">=0.2.2-rc.5 <0.3.0-0"
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check index.js"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "koishi",
+    "koishi-plugin",
+    "koishi-plugin-dev",
+    "bridge",
+    "hot-reload",
+    "websocket"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/th-dd/dsh-koishi-dev.git"
+  },
+  "author": "thdd",
+  "homepage": "https://github.com/th-dd/dsh-koishi-dev#readme",
+  "bugs": {
+    "url": "https://github.com/th-dd/dsh-koishi-dev/issues"
+  }
+}

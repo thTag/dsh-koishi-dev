@@ -1,0 +1,38 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Syntax check entrypoints
+        run: |
+          set -euo pipefail
+          for file in index.js lib/index.js; do
+            if [ -f "$file" ]; then
+              node --check "$file"
+            fi
+          done
+
+      - name: Require smoke
+        run: |
+          node -e '
+            const mod = require("./index.js")
+            if (typeof mod.apply !== "function") throw new Error("missing export: apply")
+            if (mod.name !== "dsh-koishi-dev") throw new Error("unexpected export: name")
+            if (!Array.isArray(mod.inject) || !mod.inject.includes("tools")) throw new Error("unexpected export: inject")
+          '

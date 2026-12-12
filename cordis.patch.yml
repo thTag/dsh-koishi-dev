@@ -1,0 +1,11 @@
+# dsh-koishi-dev bundle patch：把一个宿主插件行插进 profile。
+# name 必须是完整包名（loader 按包名从 profile 解析），id 是这一行在 loader 树里的稳定身份，
+# 用户在 profile 的 cordis.patch.yml 里可以用同一个 id 覆盖 config。
+- insert:
+    - id: dsh-koishi-dev-host
+      name: 'dsh-koishi-dev'
+      config:
+        url: ws://127.0.0.1:5140/dsh
+        token: ''
+        timeoutMs: 5000
+        maxLogs: 200

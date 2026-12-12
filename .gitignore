@@ -1,0 +1,5 @@
+# 构建/发布产物入库（消费者直接跑），lib/ 不要忽略
+node_modules/
+.tmp-dsh-*
+*.log
+.DS_Store
